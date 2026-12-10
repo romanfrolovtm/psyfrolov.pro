@@ -306,8 +306,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
   .nav-links{display:none;}
   .hero{grid-template-columns:1fr;}
   .hero-left{padding:110px 20px 56px;}
-  .hero-right{height:0;padding-bottom:100%;align-self:start;position:relative;overflow:hidden;}
-  .hero-right>.hero-img{position:absolute;top:0;left:0;width:100%;height:100%;display:block;object-fit:cover;object-position:top center;}
+  .hero-right{height:auto;min-height:0;align-self:start;}
+  .hero-right>.hero-img{width:100%;height:auto;display:block;object-fit:unset;filter:none;}
   .hero::before{left:-30%;top:auto;bottom:35%;}
   .hero-grad-l{background:linear-gradient(to top,var(--black) 0%,transparent 60%);}
   .stats{grid-template-columns:1fr 1fr;padding:28px 20px;gap:20px;}
