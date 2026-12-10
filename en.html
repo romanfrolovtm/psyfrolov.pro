@@ -717,10 +717,18 @@ section{scroll-margin-top:84px;}
     max-height:none !important;
     min-height:0 !important;
     aspect-ratio:auto !important;
-    object-fit:fill !important;
+    object-fit:cover !important;
     transform:none !important;
     filter:none !important;
   }
+}
+/* Портрет в блоке «Обо мне»: у тега есть height="2192", а CSS задавал
+   только ширину — браузер брал высоту из атрибута и рвал пропорции. */
+.portrait-wrap img{
+  height:auto !important;
+  max-width:100% !important;
+  aspect-ratio:auto !important;
+  object-fit:cover !important;
 }
 </style>
 </head>
